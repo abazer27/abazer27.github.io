@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Akbar Hazura Neldi — Portfolio
 
-## Getting Started
+Bilingual (EN / ID) developer portfolio built with Next.js 16 (App Router, Cache Components), Tailwind CSS 4 and `motion`.
 
-First, run the development server:
+## Features
+
+- Interactive terminal in the hero (`help`, `about`, `skills`, `projects`, `experience`, `contact`, `resume`, `lang`, `theme`, `open <slug>`, `clear`) with Tab-completion
+- Native `app/[lang]` routing, `proxy.ts` redirects `/` by `Accept-Language`, dictionaries in `dictionaries/`
+- Project detail pages at `/[lang]/projects/[slug]`
+- Dark (default) / light theme via `next-themes`, animations respect reduced motion
+- Contact form: server action posting to [Resend](https://resend.com), honeypot, validation, per-IP rate limit
+- Sitemap, robots, Open Graph images, JSON-LD
+
+## Getting started
 
 ```bash
+npm install
+cp .env.example .env.local   # then fill in the values
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Variable | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Public URL, used for canonical links, sitemap and OG |
+| `RESEND_API_KEY` | Resend API key. Without it the form shows "not set up" |
+| `CONTACT_TO_EMAIL` | Where contact messages are delivered |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Without a verified domain, Resend only delivers to the email of the account that owns the API key. To send elsewhere, verify a domain and change `from` in `app/actions.ts`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+- `npm run dev` / `npm run build` / `npm start`
+- `npm run lint`
+- `npm test` — Node's built-in test runner (`lib/lib.test.mts`)
 
-To learn more about Next.js, take a look at the following resources:
+## Content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+All content lives in `data/` (facts, stack, dates) and `dictionaries/` (translated text). Add a project by adding its slug to `ProjectSlug` in `lib/i18n.ts`, an entry in `data/projects.ts`, and `projectItems` text in both dictionaries.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploying
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This app needs a Node host (the contact form is a server action and `proxy.ts` runs on the server), so it cannot be served by GitHub Pages. Vercel works out of the box; set the three variables above.

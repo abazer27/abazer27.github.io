@@ -52,6 +52,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
+      <head>
+        {/* Reveal server-renders opacity:0; without JS it would never animate in. */}
+        <noscript>
+          <style>{"[data-reveal]{opacity:1!important;transform:none!important}"}</style>
+        </noscript>
+      </head>
       <body className="flex min-h-screen flex-col">
         <Providers>
           <a

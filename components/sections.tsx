@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Dictionary } from "@/lib/dictionaries";
 import type { Locale } from "@/lib/i18n";
-import { formatPeriod } from "@/lib/format";
+import { formatPeriod, formatYears } from "@/lib/format";
 import { experience } from "@/data/experience";
 import { projects } from "@/data/projects";
 import { site } from "@/data/site";
@@ -105,7 +105,11 @@ export function Projects({ lang, dict }: Props) {
         >
           <div className="flex items-baseline justify-between gap-3">
             <h3 className="font-semibold group-hover:text-accent">{item.title}</h3>
-            {p.year && <span className="font-mono text-xs text-muted">{p.year}</span>}
+            {p.years && (
+              <span className="font-mono text-xs text-muted">
+                {formatYears(p.years.start, p.years.end, dict.experience.present)}
+              </span>
+            )}
           </div>
           <p className="flex-1 text-sm text-muted">{item.summary}</p>
           <Tags items={p.stack} />

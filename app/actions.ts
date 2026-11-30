@@ -1,34 +1,29 @@
 "use server";
 
+import { headers } from "next/headers";
+import { isRateLimited, parseContact, type ContactInput } from "@/lib/contact";
+
 export type ContactState = {
   status: "idle" | "success" | "error";
-  error?: "invalid" | "notConfigured" | "failed";
+  error?: "invalid" | "notConfigured" | "rateLimited" | "failed";
   // Echoed back on error because React resets uncontrolled forms after an action.
-  values?: { name: string; email: string; message: string };
+  values?: ContactInput;
 };
-
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function sendContact(_prev: ContactState, formData: FormData): Promise<ContactState> {
   // Honeypot: real users never see or fill this field.
   if (formData.get("website")) return { status: "success" };
 
-  const name = String(formData.get("name") ?? "").trim();
-  const email = String(formData.get("email") ?? "").trim();
-  const message = String(formData.get("message") ?? "").trim();
-  const values = { name, email, message };
-  if (
-    !name || name.length > 100 ||
-    !EMAIL_RE.test(email) || email.length > 200 ||
-    !message || message.length > 5000
-  ) {
-    return { status: "error", error: "invalid", values };
-  }
+  const { values, valid } = parseContact(formData);
+  if (!valid) return { status: "error", error: "invalid", values };
+  const { name, email, message } = values;
 
   const key = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL;
   if (!key || !to) return { status: "error", error: "notConfigured", values };
 
+  const ip = (await headers()).get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
+  if (isRateLimited(ip)) return { status: "error", error: "rateLimited", values };
   try {
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",

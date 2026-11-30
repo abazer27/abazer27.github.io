@@ -223,6 +223,7 @@
     "errors": {
       "invalid": "Isi nama, email, dan pesan dengan benar.",
       "notConfigured": "Formulir kontak belum diatur. Silakan kirim email langsung kepada saya.",
+      "rateLimited": "Terlalu banyak pesan dalam waktu singkat. Coba lagi beberapa menit lagi atau kirim email langsung.",
       "failed": "Terjadi kesalahan saat mengirim. Coba lagi atau kirim email langsung."
     }
   },

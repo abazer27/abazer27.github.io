@@ -223,11 +223,12 @@
     "errors": {
       "invalid": "Please fill in a valid name, email and message.",
       "notConfigured": "The contact form isn't set up yet. Please email me directly.",
+      "rateLimited": "Too many messages in a short time. Please try again in a few minutes or email me directly.",
       "failed": "Something went wrong while sending. Please try again or email me directly."
     }
   },
   "footer": {
-    "rights": "Built with Next.js and Tailwind CSS."
+    "rights": "2026"
   },
   "notFound": {
     "title": "Page not found",

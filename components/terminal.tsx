@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useTheme } from "next-themes";
-import { hasLocale, type ProjectSlug } from "@/lib/i18n";
+import { hasLocale, locales, type ProjectSlug } from "@/lib/i18n";
+import { complete } from "@/lib/terminal";
 
 type Labels = {
   title: string;
@@ -47,6 +48,7 @@ export function Terminal({ lang, labels, about, skills, projects, experience, co
   const past = useRef<string[]>([]);
   const cursor = useRef(0);
   const scroller = useRef<HTMLDivElement>(null);
+  const inputEl = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     const el = scroller.current;
@@ -113,6 +115,12 @@ export function Terminal({ lang, labels, about, skills, projects, experience, co
 
   function onKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
     if (e.key === "Enter") return run(value);
+    if (e.key === "Tab") {
+      e.preventDefault();
+      return setValue(
+        complete(value, { open: projects.map((p) => p.slug), lang: locales, theme: ["dark", "light"] }),
+      );
+    }
     if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
     e.preventDefault();
     const next = Math.min(Math.max(cursor.current + (e.key === "ArrowUp" ? -1 : 1), 0), past.current.length);
@@ -144,9 +152,10 @@ export function Terminal({ lang, labels, about, skills, projects, experience, co
           </div>
         ))}
       </div>
-      <div className="flex items-center gap-2 border-t border-line px-4 py-2">
+      <div className="flex items-center gap-2 border-t border-line px-4 py-2" onClick={() => inputEl.current?.focus()}>
         <span className="text-accent" aria-hidden="true">$</span>
         <input
+          ref={inputEl}
           value={value}
           onChange={(e) => setValue(e.target.value)}
           onKeyDown={onKeyDown}

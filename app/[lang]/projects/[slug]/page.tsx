@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Tags } from "@/components/sections";
 import { getProject, projects } from "@/data/projects";
 import { getDictionary } from "@/lib/dictionaries";
+import { formatYears } from "@/lib/format";
 import { hasLocale, locales } from "@/lib/i18n";
 
 export function generateStaticParams() {
@@ -39,7 +40,11 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/project
         ← {label.back}
       </Link>
       <h1 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">{item.title}</h1>
-      {project.year && <p className="mt-2 font-mono text-sm text-muted">{project.year}</p>}
+      {project.years && (
+        <p className="mt-2 font-mono text-sm text-muted">
+          {formatYears(project.years.start, project.years.end, dict.experience.present)}
+        </p>
+      )}
       <p className="mt-6 text-lg text-muted">{item.description}</p>
 
       {item.highlights.length > 0 && (
