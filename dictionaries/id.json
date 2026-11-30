@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "title": "Akbar Hazura Neldi — Software Engineer (Fokus Frontend)",
+    "description": "Software Engineer berfokus frontend dengan pengalaman 4+ tahun membangun aplikasi web yang skalabel untuk platform fintech dan POS dengan React, Next.js, dan TypeScript."
+  },
+  "nav": {
+    "about": "Tentang",
+    "skills": "Keahlian",
+    "projects": "Proyek",
+    "experience": "Pengalaman",
+    "resume": "CV",
+    "contact": "Kontak"
+  },
+  "common": {
+    "skip": "Langsung ke konten",
+    "language": "Bahasa",
+    "toggleTheme": "Ganti tema",
+    "home": "Beranda"
+  },
+  "hero": {
+    "greeting": "Halo, saya",
+    "role": "Software Engineer (Fokus Frontend)",
+    "tagline": "4+ tahun membangun aplikasi web yang skalabel untuk platform fintech dan POS. Saya memodernisasi sistem lama dengan React, Next.js, dan TypeScript.",
+    "viewProjects": "Lihat proyek",
+    "contactMe": "Hubungi saya"
+  },
+  "terminal": {
+    "title": "akbar@portfolio: ~",
+    "welcome": "Selamat datang! Ketik 'help' atau tekan salah satu perintah di bawah.",
+    "quick": "Perintah cepat",
+    "inputLabel": "Perintah terminal",
+    "unknown": "perintah tidak ditemukan: {cmd}. Ketik 'help' untuk daftar perintah.",
+    "usageOpen": "penggunaan: open <slug>",
+    "projectNotFound": "tidak ada proyek bernama '{slug}'. Coba 'projects'.",
+    "opening": "Membuka {title}...",
+    "downloading": "Mengunduh CV...",
+    "langCurrent": "bahasa saat ini: {lang}. penggunaan: lang en|id",
+    "langSwitching": "Mengganti bahasa ke {lang}...",
+    "themeSet": "tema diubah ke {theme}",
+    "themeUsage": "penggunaan: theme [dark|light]",
+    "help": {
+      "help": "tampilkan semua perintah",
+      "about": "siapa saya",
+      "skills": "keahlian teknis saya",
+      "projects": "yang pernah saya buat (gunakan 'open <slug>')",
+      "experience": "tempat saya bekerja",
+      "contact": "cara menghubungi saya",
+      "resume": "unduh CV saya",
+      "lang": "ganti bahasa: lang en|id",
+      "theme": "ganti tema: theme [dark|light]",
+      "open": "buka proyek: open <slug>",
+      "clear": "bersihkan terminal"
+    }
+  },
+  "about": {
+    "title": "Tentang",
+    "summary": "Software Engineer berfokus frontend dengan pengalaman 4+ tahun membangun aplikasi web yang skalabel untuk platform fintech dan POS. Berpengalaman memodernisasi sistem lama dengan memigrasikan aplikasi JavaScript berskala besar ke React, Next.js, dan TypeScript.",
+    "summary2": "Saya berkontribusi pada sistem payroll dan manajemen merchant enterprise yang melayani 1.000+ merchant di pasar Amerika Serikat, berkolaborasi dengan tim lintas fungsi di Indonesia dan Amerika Serikat. Kekuatan saya ada pada arsitektur frontend, optimasi performa, desain komponen yang dapat dipakai ulang, dan integrasi API, serta pengalaman tambahan mendukung pengembangan backend dengan ASP.NET, C#, dan SQL Server.",
+    "educationTitle": "Pendidikan",
+    "education": [
+      {
+        "school": "Universitas Gunadarma",
+        "detail": "Sarjana, Teknik Informatika — IPK 3,46/4,00",
+        "period": "2016 – 2020",
+        "location": "Depok, Indonesia"
+      },
+      {
+        "school": "Babastudio Course",
+        "detail": "Belajar membuat web e-commerce dengan React.js",
+        "period": "2021",
+        "location": "Online"
+      }
+    ],
+    "languagesTitle": "Bahasa",
+    "languages": [
+      { "name": "Indonesia", "level": "Bahasa ibu" },
+      { "name": "Inggris", "level": "Kemampuan kerja profesional" }
+    ]
+  },
+  "skills": {
+    "title": "Keahlian",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Tools"
+    }
+  },
+  "projects": {
+    "title": "Proyek",
+    "intro": "Pilihan karya dari pekerjaan dan proyek pribadi saya.",
+    "other": "Proyek lainnya",
+    "details": "Detail",
+    "back": "Semua proyek",
+    "overview": "Ringkasan",
+    "highlights": "Poin penting",
+    "stack": "Teknologi",
+    "source": "Kode sumber"
+  },
+  "projectItems": {
+    "pos-modernization": {
+      "title": "Modernisasi Platform POS",
+      "summary": "Modernisasi frontend platform POS berskala besar yang melayani 1.000+ merchant di Amerika Serikat.",
+      "description": "Di Payfirst saya mengembangkan dan memelihara platform POS berskala besar yang dipakai lebih dari 1.000 merchant di Amerika Serikat, dan memimpin modernisasi frontend-nya.",
+      "highlights": [
+        "Memigrasikan tiga aplikasi web lama dari Vanilla JavaScript dan React Class Components ke Next.js, TypeScript, dan Refine.",
+        "Memigrasikan lebih dari 30.000 baris kode lama, sehingga lebih mudah dirawat dan memudahkan pengembangan fitur berikutnya.",
+        "Merancang komponen frontend yang dapat dipakai ulang, mengintegrasikan REST API, membuat form yang kompleks, dan mengoptimalkan performa aplikasi."
+      ]
+    },
+    "payroll-system": {
+      "title": "Sistem Manajemen Payroll",
+      "summary": "Sistem payroll yang dibangun dari nol, mencakup alur payroll karyawan dan perhitungan pajak AS.",
+      "description": "Di Payfirst saya membangun sistem manajemen payroll dari nol, bekerja dalam tim lintas fungsi di Indonesia dan Amerika Serikat.",
+      "highlights": [
+        "Mengimplementasikan alur payroll karyawan dan perhitungan pajak AS.",
+        "Membangun form yang kompleks dengan React Hook Form.",
+        "Berkontribusi di backend dengan membuat API dan mengelola data SQL Server menggunakan ASP.NET dan C#."
+      ]
+    },
+    "garis-2-architect": {
+      "title": "Garis 2 Architect",
+      "summary": "Website company profile yang dirancang dan dikembangkan secara mandiri.",
+      "description": "Website company profile untuk Garis 2 Architect.",
+      "highlights": [
+        "Merancang dan mengembangkan website secara mandiri.",
+        "Mengimplementasikan UI responsif menggunakan Next.js.",
+        "Mengelola deployment dan rilis ke produksi."
+      ]
+    },
+    "smartdb-jakarta": {
+      "title": "SmartDB Jakarta",
+      "summary": "Aplikasi data yang dipakai Dinas Kesehatan Jakarta untuk memantau penyebaran demam berdarah.",
+      "description": "SmartDB Jakarta adalah aplikasi yang dipakai Dinas Kesehatan Jakarta untuk mengumpulkan dan memantau data penyebaran demam berdarah. Saya mengembangkannya sebagai frontend developer freelance dalam tim tiga developer menggunakan React.js.",
+      "highlights": [
+        "Beberapa peran administrator yang disesuaikan dengan tingkat wilayah, dari area terkecil hingga wilayah yang lebih besar."
+      ]
+    },
+    "spotidev": {
+      "title": "Spotidev",
+      "summary": "Pemutar musik web dengan React.js dan Redux di atas Spotify API.",
+      "description": "Pemutar musik web yang dibuat selama Generasi Gigih. Pengguna dapat membuat playlist, memutar lagu, dan menyukai lagu. Karena memakai Spotify API dalam mode developer, aplikasi hanya dapat dibuka dengan akun Spotify tertentu.",
+      "highlights": []
+    },
+    "desa-digital": {
+      "title": "Desa Digital",
+      "summary": "Landing page responsif yang dibuat bersama tim Jabar Digital Service.",
+      "description": "Proyek tim saat magang di Jabar Digital Service, mengimplementasikan desain Figma dari tim UI/UX menjadi landing page.",
+      "highlights": [
+        "Responsif untuk layar besar, sedang, dan kecil menggunakan Windi CSS dan PostCSS.",
+        "Dibangun dengan Nuxt dan Vue.js, dengan Swiper.js untuk slider.",
+        "Menggunakan git flow saat berkolaborasi dengan tim JDS."
+      ]
+    },
+    "poketop": {
+      "title": "PokeTop",
+      "summary": "Cari dan tangkap Pokémon.",
+      "description": "Aplikasi kecil untuk mencari dan menangkap Pokémon, dibuat dengan React.js, GraphQL, dan Emotion.",
+      "highlights": []
+    }
+  },
+  "experience": {
+    "title": "Pengalaman",
+    "present": "Sekarang"
+  },
+  "experienceItems": {
+    "payfirst": {
+      "role": "Software Engineer",
+      "bullets": [
+        "Mengembangkan dan memelihara platform POS berskala besar yang melayani lebih dari 1.000 merchant di Amerika Serikat.",
+        "Memimpin modernisasi frontend dengan memigrasikan tiga aplikasi web lama dari Vanilla JavaScript dan React Class Components ke Next.js, TypeScript, dan Refine.",
+        "Memigrasikan lebih dari 30.000 baris kode lama, sehingga lebih mudah dirawat dan memudahkan pengembangan fitur berikutnya.",
+        "Membangun sistem manajemen payroll dari nol, termasuk alur payroll karyawan dan perhitungan pajak AS.",
+        "Merancang komponen frontend yang dapat dipakai ulang, mengintegrasikan REST API, membuat form yang kompleks, dan mengoptimalkan performa aplikasi.",
+        "Berkolaborasi setiap hari dengan tim lintas fungsi 25+ orang (Frontend, Backend, QA, Business Analyst, Tech Lead) di Indonesia dan Amerika Serikat.",
+        "Berkontribusi di backend dengan membuat API, men-debug masalah produksi, dan mengelola data SQL Server menggunakan ASP.NET dan C#."
+      ]
+    },
+    "smartdb": {
+      "role": "Frontend Developer (Freelance)",
+      "bullets": [
+        "Berkontribusi pada SmartDB Jakarta, aplikasi yang dipakai Dinas Kesehatan Jakarta untuk mengumpulkan dan memantau data penyebaran demam berdarah, dalam tim tiga developer menggunakan React.js.",
+        "Aplikasi memiliki beberapa peran administrator untuk tingkat wilayah yang berbeda, dari area terkecil hingga wilayah yang lebih besar."
+      ]
+    },
+    "ocbc": {
+      "role": "Software Engineer",
+      "bullets": [
+        "Bagian dari tim retail loan di OCBC, perusahaan perbankan terkemuka di Indonesia, mengembangkan sistem pinjaman untuk karyawan internal guna mengelola proses pinjaman.",
+        "Menangani pengembangan penuh sistem pinjaman menggunakan C# dan ASP.NET.",
+        "Mengembangkan tugas Windows Scheduler dan mengelola transfer file SFTP agar sistem berjalan dengan efisien."
+      ]
+    },
+    "jds": {
+      "role": "Frontend Engineer Magang",
+      "bullets": [
+        "Mengembangkan landing page 'Desa Digital' dengan Nuxt dan Vue.js sesuai desain Figma dari tim UI/UX.",
+        "Dibuat responsif untuk layar besar, sedang, dan kecil menggunakan Windi CSS dan PostCSS.",
+        "Menggunakan git flow saat bekerja dengan tim JDS."
+      ]
+    },
+    "gigih": {
+      "role": "Frontend Engineer (Siswa)",
+      "bullets": [
+        "Mempelajari dasar HTML, CSS, dan JavaScript, lalu React.js sebagai framework.",
+        "Membuat aplikasi musik web dengan playlist, pemutaran, dan fitur suka menggunakan React.js dan Spotify API."
+      ]
+    }
+  },
+  "resume": {
+    "title": "CV",
+    "text": "Ingin tahu lebih lengkap? Unduh CV saya dalam format PDF.",
+    "download": "Unduh CV"
+  },
+  "contact": {
+    "title": "Kontak",
+    "text": "Punya proyek atau peluang kerja? Kirim pesan kepada saya.",
+    "name": "Nama",
+    "email": "Email",
+    "message": "Pesan",
+    "send": "Kirim pesan",
+    "sending": "Mengirim...",
+    "success": "Terima kasih! Pesan Anda sudah terkirim.",
+    "errors": {
+      "invalid": "Isi nama, email, dan pesan dengan benar.",
+      "notConfigured": "Formulir kontak belum diatur. Silakan kirim email langsung kepada saya.",
+      "failed": "Terjadi kesalahan saat mengirim. Coba lagi atau kirim email langsung."
+    }
+  },
+  "footer": {
+    "rights": "Dibangun dengan Next.js dan Tailwind CSS."
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "back": "Kembali ke beranda"
+  }
+}

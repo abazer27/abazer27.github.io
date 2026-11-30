@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "title": "Akbar Hazura Neldi — Frontend-focused Software Engineer",
+    "description": "Frontend-focused Software Engineer with 4+ years of experience building scalable web applications for fintech and POS platforms with React, Next.js and TypeScript."
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "resume": "Resume",
+    "contact": "Contact"
+  },
+  "common": {
+    "skip": "Skip to content",
+    "language": "Language",
+    "toggleTheme": "Toggle theme",
+    "home": "Home"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Frontend-focused Software Engineer",
+    "tagline": "4+ years building scalable web applications for fintech and POS platforms. I modernize legacy systems with React, Next.js and TypeScript.",
+    "viewProjects": "View projects",
+    "contactMe": "Get in touch"
+  },
+  "terminal": {
+    "title": "akbar@portfolio: ~",
+    "welcome": "Welcome! Type 'help' or tap a command below.",
+    "quick": "Quick commands",
+    "inputLabel": "Terminal command",
+    "unknown": "command not found: {cmd}. Type 'help' for the list of commands.",
+    "usageOpen": "usage: open <slug>",
+    "projectNotFound": "no project named '{slug}'. Try 'projects'.",
+    "opening": "Opening {title}...",
+    "downloading": "Downloading resume...",
+    "langCurrent": "current language: {lang}. usage: lang en|id",
+    "langSwitching": "Switching language to {lang}...",
+    "themeSet": "theme set to {theme}",
+    "themeUsage": "usage: theme [dark|light]",
+    "help": {
+      "help": "list all commands",
+      "about": "who I am",
+      "skills": "my technical skills",
+      "projects": "things I've built (use 'open <slug>')",
+      "experience": "where I've worked",
+      "contact": "how to reach me",
+      "resume": "download my CV",
+      "lang": "switch language: lang en|id",
+      "theme": "toggle theme: theme [dark|light]",
+      "open": "open a project: open <slug>",
+      "clear": "clear the terminal"
+    }
+  },
+  "about": {
+    "title": "About",
+    "summary": "Frontend-focused Software Engineer with 4+ years of experience building scalable web applications for fintech and POS platforms. Experienced in modernizing legacy systems by migrating large-scale JavaScript applications to React, Next.js, and TypeScript.",
+    "summary2": "I have contributed to enterprise payroll and merchant management systems serving 1,000+ merchants in the US market, collaborating with cross-functional teams across Indonesia and the United States. My strengths are frontend architecture, performance optimization, reusable component design and API integration, with additional experience supporting backend development using ASP.NET, C#, and SQL Server.",
+    "educationTitle": "Education",
+    "education": [
+      {
+        "school": "Gunadarma University",
+        "detail": "Bachelor, Informatics Engineering — GPA 3.46/4.00",
+        "period": "2016 – 2020",
+        "location": "Depok, Indonesia"
+      },
+      {
+        "school": "Babastudio Course",
+        "detail": "Learned to develop an e-commerce web app with React.js",
+        "period": "2021",
+        "location": "Online"
+      }
+    ],
+    "languagesTitle": "Languages",
+    "languages": [
+      { "name": "Indonesian", "level": "Native" },
+      { "name": "English", "level": "Professional working proficiency" }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Tools"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Selected work from my jobs and personal projects.",
+    "other": "Other projects",
+    "details": "Details",
+    "back": "All projects",
+    "overview": "Overview",
+    "highlights": "Highlights",
+    "stack": "Tech stack",
+    "source": "Source code"
+  },
+  "projectItems": {
+    "pos-modernization": {
+      "title": "POS Platform Modernization",
+      "summary": "Frontend modernization of a large-scale POS platform serving 1,000+ merchants in the United States.",
+      "description": "At Payfirst I develop and maintain a large-scale POS platform used by over 1,000 merchants in the United States, and led the effort to modernize its frontend.",
+      "highlights": [
+        "Migrated three legacy web applications from Vanilla JavaScript and React Class Components to Next.js, TypeScript, and Refine.",
+        "Migrated more than 30,000 lines of legacy code, improving maintainability and enabling future feature development.",
+        "Designed reusable frontend components, integrated REST APIs, implemented complex forms, and optimized application performance."
+      ]
+    },
+    "payroll-system": {
+      "title": "Payroll Management System",
+      "summary": "A payroll system built from the ground up, covering employee payroll workflows and US tax calculations.",
+      "description": "At Payfirst I built a payroll management system from the ground up, working in a cross-functional team across Indonesia and the United States.",
+      "highlights": [
+        "Implemented employee payroll workflows and US tax calculations.",
+        "Built complex forms with React Hook Form.",
+        "Contributed to the backend by implementing APIs and managing SQL Server data using ASP.NET and C#."
+      ]
+    },
+    "garis-2-architect": {
+      "title": "Garis 2 Architect",
+      "summary": "Company profile website designed and developed independently.",
+      "description": "A company profile website for Garis 2 Architect.",
+      "highlights": [
+        "Designed and developed the website independently.",
+        "Implemented a responsive UI using Next.js.",
+        "Managed deployment and production release."
+      ]
+    },
+    "smartdb-jakarta": {
+      "title": "SmartDB Jakarta",
+      "summary": "A data application used by the Jakarta Health Department to monitor the spread of dengue fever.",
+      "description": "SmartDB Jakarta is an application used by the Health Department in Jakarta to collect and monitor data on the spread of dengue fever. I built it as a freelance frontend developer in a team of three using React.js.",
+      "highlights": [
+        "Multiple administrative roles tailored for different regional levels, from the smallest areas to larger regions."
+      ]
+    },
+    "spotidev": {
+      "title": "Spotidev",
+      "summary": "A web music player built with React.js and Redux on top of the Spotify API.",
+      "description": "A web music player built during Generasi Gigih. Users can create playlists, play a song and like a song. Because it uses the Spotify API in developer mode, it can only be opened with specific Spotify accounts.",
+      "highlights": []
+    },
+    "desa-digital": {
+      "title": "Desa Digital",
+      "summary": "A responsive landing page built with the Jabar Digital Service team.",
+      "description": "A team project built during my internship at Jabar Digital Service, implementing the Figma design from the UI/UX team as a landing page.",
+      "highlights": [
+        "Responsive for large, medium and small screens using Windi CSS and PostCSS.",
+        "Built with Nuxt and Vue.js, with Swiper.js for sliders.",
+        "Used git flow while collaborating with the JDS team."
+      ]
+    },
+    "poketop": {
+      "title": "PokeTop",
+      "summary": "Find and catch Pokémon.",
+      "description": "A small app to find and catch Pokémon, built with React.js, GraphQL and Emotion.",
+      "highlights": []
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "present": "Present"
+  },
+  "experienceItems": {
+    "payfirst": {
+      "role": "Software Engineer",
+      "bullets": [
+        "Developed and maintained a large-scale POS platform serving over 1,000 merchants in the United States.",
+        "Led the frontend modernization by migrating three legacy web applications from Vanilla JavaScript and React Class Components to Next.js, TypeScript, and Refine.",
+        "Migrated more than 30,000 lines of legacy code, improving maintainability and enabling future feature development.",
+        "Built a payroll management system from the ground up, including employee payroll workflows and US tax calculations.",
+        "Designed reusable frontend components, integrated REST APIs, implemented complex forms, and optimized application performance.",
+        "Collaborated daily with a 25+ member cross-functional team (Frontend, Backend, QA, Business Analysts, Tech Leads) across Indonesia and the United States.",
+        "Contributed to backend development by implementing APIs, debugging production issues, and managing SQL Server data using ASP.NET and C#."
+      ]
+    },
+    "smartdb": {
+      "role": "Frontend Developer (Freelance)",
+      "bullets": [
+        "Contributed to SmartDB Jakarta, an application used by the Jakarta Health Department to collect and monitor data on the spread of dengue fever, in a team of three developers using React.js.",
+        "The application has multiple administrative roles for different regional levels, from the smallest areas to larger regions."
+      ]
+    },
+    "ocbc": {
+      "role": "Software Engineer",
+      "bullets": [
+        "Part of the retail loan team at OCBC, a prominent banking company in Indonesia, developing a loan system used by internal employees to manage loan processes.",
+        "Handled full-scale development of the loan system using C# and ASP.NET.",
+        "Developed Windows Scheduler tasks and managed SFTP file transfers to keep the system running efficiently."
+      ]
+    },
+    "jds": {
+      "role": "Frontend Engineer Intern",
+      "bullets": [
+        "Developed the 'Desa Digital' landing page with Nuxt and Vue.js following the Figma design from the UI/UX team.",
+        "Built it responsive for large, medium and small screens using Windi CSS and PostCSS.",
+        "Used git flow while working with the JDS team."
+      ]
+    },
+    "gigih": {
+      "role": "Frontend Engineer Student",
+      "bullets": [
+        "Learned HTML, CSS and JavaScript fundamentals, then React.js as a framework.",
+        "Built a music web app with playlists, playback and likes using React.js and the Spotify API."
+      ]
+    }
+  },
+  "resume": {
+    "title": "Resume",
+    "text": "Want the full picture? Download my CV as a PDF.",
+    "download": "Download CV"
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Have a project or an opportunity in mind? Send me a message.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Thanks! Your message has been sent.",
+    "errors": {
+      "invalid": "Please fill in a valid name, email and message.",
+      "notConfigured": "The contact form isn't set up yet. Please email me directly.",
+      "failed": "Something went wrong while sending. Please try again or email me directly."
+    }
+  },
+  "footer": {
+    "rights": "Built with Next.js and Tailwind CSS."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to home"
+  }
+}
